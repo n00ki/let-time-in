@@ -1,9 +1,11 @@
 # Dependencies
-node_modules/
+**/node_modules/
 
 # Build output
-dist/
-dist-ssr/
+**/dist/
+**/dist-ssr/
+packages/let-time-in/let-time-in.css
+packages/let-time-in/let-time-in.js
 
 # Environment
 .env
@@ -21,3 +23,14 @@ Thumbs.db
 # Editor files
 .idea/
 *.sw?
+
+# AI tooling
+.agents/
+opencode.json
+.opencode/
+.cursor/
+.windsurf/
+.copilot/
+.aider*
+.llm/
+.ai/

@@ -1,0 +1,61 @@
+{
+  "name": "let-time-in",
+  "version": "1.0.0",
+  "description": "CDN-first utility that makes your interface age over time.",
+  "type": "module",
+  "author": "n00ki (Noam Shemesh)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/n00ki/let-time-in.git",
+    "directory": "packages/let-time-in"
+  },
+  "homepage": "https://let-time-in.dev",
+  "bugs": {
+    "url": "https://github.com/n00ki/let-time-in/issues"
+  },
+  "keywords": [
+    "aging",
+    "weathering",
+    "ui",
+    "css",
+    "time",
+    "patina",
+    "visual-effects",
+    "cdn"
+  ],
+  "sideEffects": [
+    "./dist/let-time-in.css",
+    "./dist/let-time-in.js"
+  ],
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./let-time-in.css": "./dist/let-time-in.css",
+    "./let-time-in.js": "./dist/let-time-in.js",
+    "./dist/let-time-in.css": "./dist/let-time-in.css",
+    "./dist/let-time-in.js": "./dist/let-time-in.js"
+  },
+  "files": [
+    "dist",
+    "let-time-in.css",
+    "let-time-in.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "unpkg": "let-time-in.js",
+  "jsdelivr": "let-time-in.js",
+  "scripts": {
+    "build": "bun run scripts/build.ts && tsc -p tsconfig.build.json",
+    "check": "tsc -p tsconfig.json",
+    "fix": "prettier --write ."
+  },
+  "devDependencies": {
+    "bun-types": "^1.3.2",
+    "typescript": "~5.9.3"
+  }
+}
