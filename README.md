@@ -74,12 +74,3 @@ bun run build    # build everything
 bun run check    # type check
 bun run fix      # format + lint
 ```
-
-## Release
-
-1. Update `packages/let-time-in/package.json` version and `CHANGELOG.md`.
-2. Run `bun run fix`, `bun run check`, `bun run build`.
-3. Commit, tag, and push (`git tag vX.Y.Z && git push --tags`).
-4. Verify CDN assets:
-   - `https://unpkg.com/let-time-in@1/let-time-in.css`
-   - `https://unpkg.com/let-time-in@1/let-time-in.js`
