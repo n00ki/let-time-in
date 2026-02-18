@@ -60,6 +60,10 @@ controller.disconnect();
 const age = calculateAge(new Date('2007-06-29')); // 0..1
 ```
 
+## Contributing
+
+Contributions are welcome! Feel free to open an issue or submit a PR 💪
+
 ## Development
 
 This is a Bun workspace monorepo:
